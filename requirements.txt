@@ -1,0 +1,24 @@
+# LangChain Core
+langchain
+langchain-core
+
+# OpenAI Integration
+langchain-openai
+openai
+ 
+transformers
+
+# Environment Variable Management
+python-dotenv
+
+# Machine Learning Utilities
+numpy
+scikit-learn
+
+langchain-community
+
+pypdf
+
+sentence-transformers
+
+langchain-groq
